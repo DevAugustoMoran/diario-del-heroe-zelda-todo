@@ -143,3 +143,22 @@ ion-alert .alert-message { color: #3a3120 !important; }
 ion-alert .alert-button { color: #2b2417 !important; font-weight: 800; border-radius: 999px; }
 ion-alert .alert-button.alert-button-role-destructive { color: #a63d2d !important; }
 ion-toast { --border-radius: 999px; }
+
+/* Campos de formulario: texto oscuro legible y sin líneas sobrepuestas */
+ion-input.field, ion-textarea.field, ion-select.field { --color: #2b2417 !important; color: #2b2417 !important; overflow: hidden; --highlight-color-focused: transparent; --highlight-color-valid: transparent; --highlight-color-invalid: transparent; --highlight-height: 0px; --border-width: 0; --border-color: transparent; --background: #f4e9c8; }
+ion-input.field input, ion-textarea.field textarea, ion-input.field .native-input, ion-textarea.field .native-textarea { color: #2b2417 !important; -webkit-text-fill-color: #2b2417 !important; caret-color: #8a2a1f; font-family: 'Nunito', sans-serif; }
+ion-input.field input::placeholder, ion-textarea.field textarea::placeholder { color: #8a7a4f !important; -webkit-text-fill-color: #8a7a4f !important; opacity: 1; }
+ion-select.field::part(text), ion-select.field::part(placeholder) { color: #2b2417; }
+ion-select.field::part(placeholder) { color: #8a7a4f; opacity: 1; }
+ion-select.field::part(icon) { color: #5a4c2b; opacity: 1; }
+.field .input-highlight, .field .textarea-highlight, .field .select-highlight, .field .item-highlight { display: none !important; }
+ion-segment-button::part(indicator), ion-segment-button::part(indicator-background) { display: none; }
+ion-segment-button.segment-button-checked { background: rgba(212, 175, 55, .22); border-radius: 999px; }
+ion-input.field, ion-textarea.field, ion-select.field { --padding-start: 16px !important; --padding-end: 16px !important; }
+ion-input.field input, ion-textarea.field textarea { padding-inline: 16px !important; }
+ion-select.field { padding-inline: 16px; }
+ion-textarea.field textarea { padding-top: 12px !important; }
+ion-header { border-bottom: 2px solid var(--gold); background: #0f2018; }
+ion-header::after { display: none; }
+ion-toolbar { border-bottom: 0; --border-width: 0; }
+ion-tab-bar { overflow: hidden; }

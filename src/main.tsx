@@ -12,8 +12,9 @@ import '@ionic/react/css/flex-utils.css';
 import '@ionic/react/css/display.css';
 import '@fontsource/cinzel/600.css';
 import '@fontsource/cinzel/800.css';
-import '@fontsource/lora/400.css';
-import '@fontsource/lora/600.css';
+import '@fontsource/nunito/400.css';
+import '@fontsource/nunito/600.css';
+import '@fontsource/nunito/800.css';
 import './theme.css';
 
 setupIonicReact({ mode: 'md' });

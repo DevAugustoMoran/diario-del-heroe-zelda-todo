@@ -1,0 +1,12 @@
+{
+  "name": "Diario del Héroe · To-Do List de Zelda",
+  "short_name": "Diario del Héroe",
+  "description": "Lista de tareas con temática de The Legend of Zelda, organizada por juego.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14291f",
+  "theme_color": "#14291f",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

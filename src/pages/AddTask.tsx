@@ -39,7 +39,7 @@ const AddTask: React.FC = () => {
       <IonContent fullscreen>
         <div className="page form">
           <label className="field-label">Juego de la saga</label>
-          <IonSelect value={gameId} placeholder="Selecciona un juego" interface="action-sheet" className="field"
+          <IonSelect value={gameId} placeholder="Selecciona un juego" interface="action-sheet" cancelText="Cancelar" className="field"
             onIonChange={(e) => { setGameId(e.detail.value); setError(''); }} aria-label="Juego de la saga">
             {GAMES.map((g) => <IonSelectOption key={g.id} value={g.id}>{g.title} ({g.year})</IonSelectOption>)}
           </IonSelect>

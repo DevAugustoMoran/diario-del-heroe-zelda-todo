@@ -12,6 +12,7 @@
   "dependencies": {
     "@fontsource/cinzel": "^5.3.1",
     "@fontsource/lora": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
     "@ionic/react": "^8.8.21",
     "@ionic/react-router": "^8.8.21",
     "ionicons": "^7.4.0",
